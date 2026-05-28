@@ -1,0 +1,192 @@
+
+
+.input-text {
+    border: 1px solid rgb(73, 74, 73);
+    width: 170px;
+    height: 30px;
+    padding: 10px;
+    color: rgb(73, 74, 73);
+}
+
+.valid {
+    border: 1px solid rgb(90, 182, 90);
+    color: rgb(90, 182, 90);
+}
+
+.invalid {
+    border: 1px solid rgb(235, 67, 67);
+    color: rgb(235, 67, 67);
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+.togle {
+    display: inline-block;
+    width: 45px;
+    height: 20px;
+    background-color: #ccc;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    border: 1px solid green;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 23px;
+    height: 18px;
+    background-color: #fff;
+    border-radius: 15%;
+    transition: transform 0.3s easy;
+}
+
+input[type="checkbox"]:checked + .slider {
+    transform: translateX(-22px);
+    background-color: green;
+    border: 1px solid green;
+}
+
+.togle.red {
+    border: 1px solid rgb(179, 19, 19);
+}
+
+.slider_red {
+     position: absolute;
+    top: 0;
+    left: 0;
+    width: 23px;
+    height: 18px;
+    background-color: #fff;
+    border-radius: 15%;
+    transition: transform 0.3s easy;
+}
+
+input[type="checkbox"]:checked + .slider_red {
+    transform: translateX(22px);
+    background-color: rgb(179, 19, 19);
+    border: 1px solid rgb(179, 19, 19);
+}
+.checked {
+    margin-right: 20px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+
+
+.circle {
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border: 1px solid green;
+    position: relative;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.min_circle {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: #fff;
+    border-radius: 50%;
+    margin: auto;
+    position: absolute;
+    left: 1.4px;
+    top: 2px;
+    transition: transform 0.3s easy;
+}
+
+input[type="radio"]:checked + .min_circle {
+    background-color: green;
+}
+
+.radio, .circle {
+    display: inline-block;
+}
+
+button {
+    width: 100px;
+    height: 40px;
+    color: white;
+    border: 0px;
+    border-radius: 8%;
+    font-size:small;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.active {
+    background-color: #2ba75d;
+}
+
+.active:hover {
+    background-color: #208147;
+}
+
+.hover.green {
+    background-color: #124e2d;
+}
+
+.hover.green:hover {
+    background-color: #0c341e;
+}
+
+.danger {
+    background-color: #db4551;
+}
+
+.danger:hover {
+    background-color: #87252d;
+}
+
+.hover.red {
+    background-color: #65151b;
+}
+
+.hover.red:hover {
+    background-color: #25080a;
+}
+
+.disabled {
+    background-color: #777474;
+}
+
+.disabled:hover {
+    background-color: #545252;
+}
+
+.plus {
+    background-color: #2ba75d;
+    border-radius: 50%;
+    width: 40px;
+    border: 0px;
+    font-size: large;
+}
+
+.plus:hover {
+    background-color: #196f3b;
+}
+
+.minus {
+    background-color: #db4551;
+    border-radius: 50%;
+    width: 40px;
+    border: 0px;
+    font-size: large;
+}
+
+.minus:hover {
+    background-color: #972932;
+}
+
+textarea {
+    width: 500px;
+    height: 150px;
+}

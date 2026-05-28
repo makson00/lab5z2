@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h2>Inputs</h2>
+        <input class="input-text" type="text" placeholder="Enter some text">
+        <input class="input-text valid" type="text" value="valid text                             ✓">
+        <input class="input-text invalid" type="text" value="invalid text                          ✖">
+        <h2>Check boxes</h2>
+        <label class="checked">
+            <label class="togle">
+                <input type="checkbox" checked="checked"  name="sub">
+                <span class="slider"></span>
+            </label>
+            Subscribe
+        </label>
+        <label class="checked">
+            <label class="togle red">
+                <input type="checkbox" checked="checked"  name="sub">
+                <span class="slider_red"></span>
+            </label>
+            Subscribe
+        </label>
+        <h2>Radio buttons</h2>
+        <label>Gender:</label>
+        <label class="radio">
+            <div class="circle">
+                <input type="radio" name="Male">
+                <span class="min_circle"></span>
+            </div>
+            <span>Male</span>
+        </label>
+        <label class="radio">
+            <div class="circle">
+                <input type="radio" name="Male">
+                <span class="min_circle"></span>
+            </div>
+            <span>Female</span>
+        </label>
+        
+        <h2>Buttons</h2>
+        <button class="active">Active</button>
+        <button class="hover green">Hover</button>
+        <button class="danger">Danger</button>
+        <button class="hover red">Hover</button>
+        <button class="disabled">Disabled</button>
+        <button class="plus">+</button>
+        <button class="minus">-</button>
+        <h2>Text area</h2>
+        <textarea></textarea>
+    </form>
+</body>
+</html>
